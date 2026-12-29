@@ -7,6 +7,8 @@ name = "transport-bridge"
 version = "0.1.0"
 description = "Generic transport validation bridge: typed contracts, two read-only backends (Sagnac reference, SSZ), zero shared formulas"
 readme = "README.md"
+license = {text = "LicenseRef-ACSL-1.4"}
+authors = [{name = "Lino Casu"}, {name = "Carmen Casu"}]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24"]
 

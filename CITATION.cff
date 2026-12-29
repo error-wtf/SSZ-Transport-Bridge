@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the human authors (Lino Casu and Carmen Casu) and note AI assistance where applicable. Cite third-party dependencies and external proofs under their original sources."
+title: "SSZ-Transport-Bridge"
+type: software
+authors:
+  - family-names: Casu
+    given-names: Lino
+  - family-names: Casu
+    given-names: Carmen
+date-released: "2026-12-29"
+repository-code: "https://github.com/error-wtf/SSZ-Transport-Bridge"
+license: "LicenseRef-ACSL-1.4"
+abstract: "Generic typed-contract transport bridge: Sagnac reference + SSZ synthetic inversion, zero shared formulas"
